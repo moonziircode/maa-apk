@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/monitor_delivery_navigation"
+    app:startDestination="@+id/deliveryMonitorFragment">
+    <fragment
+        android:label="deliveryMonitorFragment"
+        android:name="id.anteraja.maa.agent.view.ui.monitordelivery.MonitorDeliveryActivity"
+        android:id="@+id/deliveryMonitorFragment"/>
+    <dialog
+        android:name="id.anteraja.maa.agent.view.ui.monitordelivery.BsdFilterMonitorDlvFragment"
+        android:id="@+id/bsdFilter"/>
+</navigation>

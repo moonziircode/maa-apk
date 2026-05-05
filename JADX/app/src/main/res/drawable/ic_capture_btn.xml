@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/bg_ellipse_btn_camera"/>
+    <item
+        android:drawable="@drawable/fg_ellipse_btn_camera"
+        android:left="7.5dp"
+        android:top="7.5dp"
+        android:right="7.5dp"
+        android:bottom="7.5dp"/>
+</layer-list>

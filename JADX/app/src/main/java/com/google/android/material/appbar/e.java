@@ -1,0 +1,24 @@
+package com.google.android.material.appbar;
+
+import android.R;
+import android.animation.ObjectAnimator;
+import android.animation.StateListAnimator;
+import android.view.View;
+import com.google.android.material.a;
+
+/* JADX INFO: loaded from: classes.dex */
+class e {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    private static final int[] f8299a = {R.attr.stateListAnimator};
+
+    static void a(View view, float f) {
+        int integer = view.getResources().getInteger(a.g.f8217a);
+        StateListAnimator stateListAnimator = new StateListAnimator();
+        long j = integer;
+        stateListAnimator.addState(new int[]{R.attr.enabled, a.b.E, -a.b.F}, ObjectAnimator.ofFloat(view, "elevation", 0.0f).setDuration(j));
+        stateListAnimator.addState(new int[]{R.attr.enabled}, ObjectAnimator.ofFloat(view, "elevation", f).setDuration(j));
+        stateListAnimator.addState(new int[0], ObjectAnimator.ofFloat(view, "elevation", 0.0f).setDuration(0L));
+        view.setStateListAnimator(stateListAnimator);
+    }
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/maa_cek_ongkir_navigation"
+    app:startDestination="@+id/cekOngkirFragment">
+    <fragment
+        android:label="cekOngkirFragment"
+        android:name="id.anteraja.maa.agent.view.ui.cekongkir.CekOngkirFragment"
+        android:id="@+id/cekOngkirFragment">
+        <action
+            android:id="@+id/action_cekOngkirFragment_to_ratesFragment"
+            app:destination="@+id/ratesFragment"/>
+    </fragment>
+    <fragment
+        android:label="ratesFragment"
+        android:name="id.anteraja.maa.agent.view.ui.cekongkir.RatesFragment"
+        android:id="@+id/ratesFragment"/>
+</navigation>

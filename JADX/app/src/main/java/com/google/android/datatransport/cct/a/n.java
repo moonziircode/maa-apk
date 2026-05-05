@@ -1,0 +1,34 @@
+package com.google.android.datatransport.cct.a;
+
+import android.util.JsonReader;
+import android.util.JsonToken;
+import java.io.IOException;
+import java.io.Reader;
+
+/* JADX INFO: loaded from: classes.dex */
+public abstract class n {
+    public abstract long a();
+
+    static n a(long j) {
+        return new h(j);
+    }
+
+    public static n a(Reader reader) throws IOException {
+        JsonReader jsonReader = new JsonReader(reader);
+        try {
+            jsonReader.beginObject();
+            while (jsonReader.hasNext()) {
+                if (jsonReader.nextName().equals("nextRequestWaitMillis")) {
+                    if (jsonReader.peek() == JsonToken.STRING) {
+                        return a(Long.parseLong(jsonReader.nextString()));
+                    }
+                    return a(jsonReader.nextLong());
+                }
+                jsonReader.skipValue();
+            }
+            throw new IOException("Response is missing nextRequestWaitMillis field.");
+        } finally {
+            jsonReader.close();
+        }
+    }
+}

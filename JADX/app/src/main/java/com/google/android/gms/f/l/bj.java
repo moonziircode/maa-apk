@@ -1,0 +1,16 @@
+package com.google.android.gms.f.l;
+
+import java.util.Iterator;
+import java.util.Map;
+
+/* JADX INFO: loaded from: classes.dex */
+final class bj extends by {
+    bj(Iterator it) {
+        super(it);
+    }
+
+    @Override // com.google.android.gms.f.l.by
+    final /* synthetic */ Object a(Object obj) {
+        return ((Map.Entry) obj).getKey();
+    }
+}

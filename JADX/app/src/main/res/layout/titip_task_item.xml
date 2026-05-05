@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/titip_task_item_0"
+    android:background="@drawable/rounded_corner"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="12dp">
+    <id.anteraja.maa.common.utils.ui.FontTextView
+        android:textColor="@color/textDefault"
+        android:id="@+id/tvAwbLabel"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="No. AWB:"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <id.anteraja.maa.common.utils.ui.FontTextView
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="@color/textDefault"
+        android:id="@+id/tvAwb"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="10000162207"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/tvAwbLabel"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <id.anteraja.maa.common.utils.ui.FontTextView
+        android:textColor="@color/textDefault"
+        android:id="@+id/tvStateLabel"
+        android:visibility="gone"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Status :"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvAwb"/>
+    <id.anteraja.maa.common.utils.ui.FontTextView
+        android:textColor="@color/textDefault"
+        android:id="@+id/tvState"
+        android:visibility="gone"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Error"
+        app:layout_constraintStart_toEndOf="@+id/tvStateLabel"
+        app:layout_constraintTop_toTopOf="@+id/tvStateLabel"/>
+    <id.anteraja.maa.common.utils.ui.FontTextView
+        android:textColor="@color/textDefault"
+        android:id="@+id/tvMsgLabel"
+        android:visibility="gone"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Info: "
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvStateLabel"/>
+    <id.anteraja.maa.common.utils.ui.FontTextView
+        android:textColor="@color/textDefault"
+        android:id="@+id/tvMsg"
+        android:visibility="gone"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Already Handover before."
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/tvMsgLabel"
+        app:layout_constraintTop_toTopOf="@+id/tvMsgLabel"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

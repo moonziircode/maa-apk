@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude
+        domain="database"
+        path="mitraAja"/>
+    <exclude
+        domain="sharedpref"
+        path="id.anteraja.maa_preferences.xml"/>
+    <exclude
+        domain="sharedpref"
+        path="secret_shared_prefs.xml"/>
+    <exclude
+        domain="sharedpref"
+        path="AppCnter.xml"/>
+    <exclude
+        domain="file"
+        path="error"/>
+</full-backup-content>

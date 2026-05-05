@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/maa_add_order_navigation"
+    app:startDestination="@+id/bulkyScanFragment">
+    <fragment
+        android:label="claimBulkyScanFragment"
+        android:name="id.anteraja.maa.agent.view.ui.claimbulky.ClaimBulkyScanFragment"
+        android:id="@+id/bulkyScanFragment">
+        <action
+            android:id="@+id/action_submit_scanFragment_to_taskFragment"
+            app:destination="@+id/bulkyTaskFragment"/>
+    </fragment>
+    <fragment
+        android:label="claimBulkyTaskFragment"
+        android:name="id.anteraja.maa.agent.view.ui.claimbulky.ClaimBulkyTaskFragment"
+        android:id="@+id/bulkyTaskFragment">
+        <action
+            android:id="@+id/action_click_taskFragment_to_detailFragment"
+            app:destination="@+id/bulkyDetailTaskFragment"/>
+    </fragment>
+    <fragment
+        android:label="claimBulkyDetailTaskFragement"
+        android:name="id.anteraja.maa.agent.view.ui.claimbulky.ClaimBulkyDetailTaskFragment"
+        android:id="@+id/bulkyDetailTaskFragment"/>
+</navigation>

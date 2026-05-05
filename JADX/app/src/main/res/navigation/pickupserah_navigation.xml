@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/serah_navigation"
+    app:startDestination="@+id/serahPickupScannerFragment">
+    <fragment
+        android:name="id.anteraja.maa.agent.view.ui.pickupserah.PickupSerahScannerFragment"
+        android:id="@+id/serahPickupScannerFragment">
+        <action
+            android:id="@+id/action_scannerFragment_to_summaryFragment"
+            app:destination="@+id/summaryFragment"/>
+    </fragment>
+    <fragment
+        android:name="id.anteraja.maa.agent.view.ui.pickupserah.PickupSerahSummaryFragment"
+        android:id="@+id/summaryFragment">
+        <action
+            android:id="@+id/action_summaryFragment_to_serahDialog"
+            app:destination="@+id/serahDialog"/>
+    </fragment>
+    <dialog
+        android:name="id.anteraja.maa.agent.view.ui.pickupserah.PickupSerahBsdFragment"
+        android:id="@+id/serahDialog">
+        <action
+            android:id="@+id/action_serahDialog_to_successFragment"
+            app:destination="@+id/successFragment"/>
+    </dialog>
+    <fragment
+        android:name="id.anteraja.maa.agent.view.ui.pickupserah.SuccessPickupSerahFragment"
+        android:id="@+id/successFragment"/>
+</navigation>

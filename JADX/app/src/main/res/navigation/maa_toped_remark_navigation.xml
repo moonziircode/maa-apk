@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/maa_toped_remark_navigation"
+    app:startDestination="@+id/maaRemarkNoteFragment">
+    <fragment
+        android:label="maaRemarkNoteFragment"
+        android:name="id.anteraja.maa.agent.view.ui.topedremark.MaaRemarkNoteFragment"
+        android:id="@+id/maaRemarkNoteFragment">
+        <action
+            android:id="@+id/action_remark_note_to_remark_pic"
+            app:destination="@+id/maaRemarkPicFragment"/>
+    </fragment>
+    <fragment
+        android:label="maaRemarkPicFragment"
+        android:name="id.anteraja.maa.agent.view.ui.topedremark.MaaRemarkPicFragment"
+        android:id="@+id/maaRemarkPicFragment"/>
+</navigation>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/activity_maa_pickup_scan_0"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <id.anteraja.maa.common.utils.ui.FontTextView
+        android:textSize="8pt"
+        android:textColor="@android:color/white"
+        android:id="@+id/tvScan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:text="@string/maa_label_pickup_scan"
+        android:layout_marginStart="50dp"
+        android:layout_marginEnd="50dp"
+        app:fontName="@string/open_sans_regular"
+        app:layout_constraintBottom_toTopOf="@+id/btnReprintAwb"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+    <id.anteraja.maa.common.utils.ui.FontButton
+        android:textSize="7pt"
+        android:textColor="@color/magenta"
+        android:gravity="center"
+        android:id="@+id/btnReprintAwb"
+        android:background="@drawable/rounded_corner_border_magenta"
+        android:padding="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="40dp"
+        android:layout_marginRight="40dp"
+        android:layout_marginBottom="20dp"
+        android:foreground="?android:attr/selectableItemBackground"
+        android:text="@string/maa_button_reprint_awb"
+        app:fontName="@string/open_sans_bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

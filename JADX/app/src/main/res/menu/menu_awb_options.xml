@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_print_pdf"
+        android:title="Cetak PDF"/>
+    <item
+        android:id="@+id/action_print_awb"
+        android:title="Cetak AWB"/>
+    <item
+        android:id="@+id/action_delete"
+        android:title="Hapus Order"/>
+    <item
+        android:id="@+id/action_payment"
+        android:title="Lanjutkan Pembayaran"/>
+</menu>

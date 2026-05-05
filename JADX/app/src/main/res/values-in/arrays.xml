@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="category_list">
+        <item>KATEGORI</item>
+        <item>Elektronik</item>
+        <item>Model</item>
+        <item>Makanan dan minuman kering</item>
+        <item>Rumah tangga</item>
+        <item>Mainan &amp; hobi</item>
+        <item>Otomotif</item>
+        <item>Perlengkapan tulis</item>
+        <item>Mebel</item>
+        <item>Perawatan &amp; kesehatan</item>
+    </array>
+    <array name="commision_month_list">
+        <item>October 2019</item>
+        <item>November 2019</item>
+        <item>December 2019</item>
+        <item>January 2020</item>
+        <item>February 2020</item>
+    </array>
+    <array name="month_list">
+        <item>Januari</item>
+        <item>Februari</item>
+        <item>Maret</item>
+        <item>April</item>
+        <item>Mei</item>
+        <item>Juni</item>
+        <item>Juli</item>
+        <item>Agustus</item>
+        <item>September</item>
+        <item>Oktober</item>
+        <item>November</item>
+        <item>Desember</item>
+    </array>
+    <array name="pickupday_list">
+        <item>Hari ini</item>
+        <item>Besok</item>
+    </array>
+    <array name="pickuptime_list">
+        <item>10.00 – 12.00</item>
+        <item>12.00 – 14.00</item>
+        <item>14.00 – 16.00</item>
+        <item>16.00 – 18.00</item>
+        <item>18.00 – 20.00</item>
+    </array>
+</resources>

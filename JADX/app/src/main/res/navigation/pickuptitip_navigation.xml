@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/titip_navigation"
+    app:startDestination="@+id/titipPickupScannerFragment">
+    <fragment
+        android:name="id.anteraja.maa.agent.view.ui.pickuptitip.PickupTitipScannerFragment"
+        android:id="@+id/titipPickupScannerFragment">
+        <action
+            android:id="@+id/action_scannerFragment_to_summaryDialog"
+            app:destination="@+id/summaryDialog"/>
+    </fragment>
+    <dialog
+        android:name="id.anteraja.maa.agent.view.ui.pickuptitip.SummaryTitipBsdFragment"
+        android:id="@+id/summaryDialog">
+        <action
+            android:id="@+id/action_summaryDialog_to_successFragment"
+            app:destination="@+id/successTitipFragment"/>
+    </dialog>
+    <fragment
+        android:name="id.anteraja.maa.agent.view.ui.pickuptitip.SuccessPickupTitipFragment"
+        android:id="@+id/successTitipFragment"/>
+</navigation>

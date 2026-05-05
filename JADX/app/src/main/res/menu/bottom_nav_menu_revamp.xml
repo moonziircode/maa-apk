@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:icon="@drawable/bottom_nav_menu_selector"
+        android:id="@+id/item_nav_home"
+        android:title="Home"
+        app:showAsAction="always"/>
+    <item
+        android:icon="@drawable/ic_tasklist"
+        android:id="@+id/item_nav_tasklist"
+        android:title="Task List"
+        app:showAsAction="always"/>
+    <item
+        android:icon="@drawable/ic_partner"
+        android:id="@+id/item_nav_profile"
+        android:title="Profile"
+        app:showAsAction="always"/>
+</menu>

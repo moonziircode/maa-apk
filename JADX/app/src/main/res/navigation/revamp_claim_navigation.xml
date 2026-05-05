@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/revamp_claim_navigation"
+    app:startDestination="@+id/scanClaimFragment">
+    <fragment
+        android:label="scanClaimFragment"
+        android:name="id.anteraja.maa.agent.view.ui.claimrevamp.ScanClaimFragment"
+        android:id="@+id/scanClaimFragment">
+        <action
+            android:id="@+id/action_scannerFragment_to_amaTasksDialog"
+            app:destination="@+id/amaTasksFragment"/>
+        <action
+            android:id="@+id/action_scannerFragment_to_successClaimFragment"
+            app:destination="@+id/successClaimFragment"/>
+        <argument
+            android:name="activeTab"
+            app:argType="integer"/>
+    </fragment>
+    <fragment
+        android:label="successClaimFragment"
+        android:name="id.anteraja.maa.agent.view.ui.claimrevamp.SuccessClaimFragment"
+        android:id="@+id/successClaimFragment"/>
+    <dialog
+        android:label="amaTasksFragment"
+        android:name="id.anteraja.maa.agent.view.ui.claimrevamp.AmaTasksBsdFragment"
+        android:id="@+id/amaTasksFragment">
+        <argument
+            android:name="phoneNumber"
+            app:argType="string"/>
+    </dialog>
+    <dialog
+        android:label="failedCompleteFragment"
+        android:name="id.anteraja.maa.agent.view.ui.claimrevamp.FailedCompleteBsdFragment"
+        android:id="@+id/failedCompleteFragment"/>
+</navigation>

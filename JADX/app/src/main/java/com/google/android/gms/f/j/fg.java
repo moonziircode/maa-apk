@@ -1,0 +1,51 @@
+package com.google.android.gms.f.j;
+
+import com.karumi.dexter.BuildConfig;
+import java.util.List;
+
+/* JADX INFO: loaded from: classes.dex */
+public final class fg extends iw<fg, ff> implements kg {
+    private static final fg zza;
+    private int zze;
+    private String zzf = BuildConfig.FLAVOR;
+    private je<fn> zzg = aq();
+
+    static {
+        fg fgVar = new fg();
+        zza = fgVar;
+        iw.a((Class<fg>) fg.class, fgVar);
+    }
+
+    private fg() {
+    }
+
+    @Override // com.google.android.gms.f.j.iw
+    protected final Object a(int i, Object obj, Object obj2) {
+        int i2 = i - 1;
+        if (i2 == 0) {
+            return (byte) 1;
+        }
+        if (i2 == 2) {
+            return a(zza, "\u0001\u0002\u0000\u0001\u0001\u0002\u0002\u0000\u0001\u0000\u0001ဈ\u0000\u0002\u001b", new Object[]{"zze", "zzf", "zzg", fn.class});
+        }
+        if (i2 == 3) {
+            return new fg();
+        }
+        fc fcVar = null;
+        if (i2 == 4) {
+            return new ff(fcVar);
+        }
+        if (i2 != 5) {
+            return null;
+        }
+        return zza;
+    }
+
+    public final String b() {
+        return this.zzf;
+    }
+
+    public final List<fn> c() {
+        return this.zzg;
+    }
+}

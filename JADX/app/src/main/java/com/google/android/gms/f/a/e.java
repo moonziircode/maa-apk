@@ -1,0 +1,11 @@
+package com.google.android.gms.f.a;
+
+import android.os.IInterface;
+import android.os.RemoteException;
+
+/* JADX INFO: loaded from: classes.dex */
+public interface e extends IInterface {
+    String a() throws RemoteException;
+
+    boolean a(boolean z) throws RemoteException;
+}

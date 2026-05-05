@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/maa_edit_order_navigation"
+    app:startDestination="@+id/maaEditOrderRecipientFragment">
+    <fragment
+        android:label="maaEditOrderRecipientFragment"
+        android:name="id.anteraja.maa.agent.view.ui.editorder.MaaEditOrderRecipientFragment"
+        android:id="@+id/maaEditOrderRecipientFragment">
+        <action
+            android:id="@+id/action_edit_recipientFragment_to_itemFragment"
+            app:destination="@+id/maaEditOrderItemFragment"/>
+        <action
+            android:id="@+id/action_edit_recipientFragment_to_platformItemFragment"
+            app:destination="@+id/maaPlatformEditOrderItemFragment"/>
+    </fragment>
+    <fragment
+        android:label="maaEditOrderItemFragment"
+        android:name="id.anteraja.maa.agent.view.ui.editorder.MaaEditOrderItemFragment"
+        android:id="@+id/maaEditOrderItemFragment">
+        <action
+            android:id="@+id/action_edit_itemFragment_to_durationFragment"
+            app:destination="@+id/maaEditOrderDurationFragment"/>
+    </fragment>
+    <fragment
+        android:label="maaPlatformEditOrderItemFragment"
+        android:name="id.anteraja.maa.agent.view.ui.editorder.PlatformEditOrderItemFragment"
+        android:id="@+id/maaPlatformEditOrderItemFragment">
+        <action
+            android:id="@+id/action_platformEdit_itemFragment_to_durationFragment"
+            app:destination="@+id/maaEditOrderDurationFragment"/>
+    </fragment>
+    <fragment
+        android:label="maaEditOrderDurationFragment"
+        android:name="id.anteraja.maa.agent.view.ui.editorder.MaaEditOrderDurationFragment"
+        android:id="@+id/maaEditOrderDurationFragment"/>
+</navigation>

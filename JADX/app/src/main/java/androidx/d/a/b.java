@@ -1,0 +1,53 @@
+package androidx.d.a;
+
+import android.database.Cursor;
+import android.widget.Filter;
+
+/* JADX INFO: loaded from: classes.dex */
+class b extends Filter {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    a f2197a;
+
+    interface a {
+        Cursor a();
+
+        Cursor a(CharSequence charSequence);
+
+        void a(Cursor cursor);
+
+        CharSequence b(Cursor cursor);
+    }
+
+    b(a aVar) {
+        this.f2197a = aVar;
+    }
+
+    @Override // android.widget.Filter
+    public CharSequence convertResultToString(Object obj) {
+        return this.f2197a.b((Cursor) obj);
+    }
+
+    @Override // android.widget.Filter
+    protected Filter.FilterResults performFiltering(CharSequence charSequence) {
+        Cursor cursorA = this.f2197a.a(charSequence);
+        Filter.FilterResults filterResults = new Filter.FilterResults();
+        if (cursorA != null) {
+            filterResults.count = cursorA.getCount();
+            filterResults.values = cursorA;
+        } else {
+            filterResults.count = 0;
+            filterResults.values = null;
+        }
+        return filterResults;
+    }
+
+    @Override // android.widget.Filter
+    protected void publishResults(CharSequence charSequence, Filter.FilterResults filterResults) {
+        Cursor cursorA = this.f2197a.a();
+        if (filterResults.values == null || filterResults.values == cursorA) {
+            return;
+        }
+        this.f2197a.a((Cursor) filterResults.values);
+    }
+}

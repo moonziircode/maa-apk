@@ -1,0 +1,21 @@
+package com.google.android.gms.f.a;
+
+import android.os.Parcel;
+
+/* JADX INFO: loaded from: classes.dex */
+public class c {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    private static final ClassLoader f5344a = c.class.getClassLoader();
+
+    private c() {
+    }
+
+    public static void a(Parcel parcel, boolean z) {
+        parcel.writeInt(1);
+    }
+
+    public static boolean a(Parcel parcel) {
+        return parcel.readInt() != 0;
+    }
+}

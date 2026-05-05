@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="29dp"
+    android:width="29dp"
+    android:viewportWidth="29"
+    android:viewportHeight="29">
+    <path
+        android:fillColor="@drawable/_maa_ic_map__0_res_0x7f080012"
+        android:pathData="M14.7479,5.9487C11.5361,5.9487 8.9231,8.5618 8.9231,11.7735C8.9231,12.7377 9.1641,13.6936 9.6224,14.5416L14.4293,23.2353C14.4933,23.3512 14.6153,23.423 14.7479,23.423C14.8805,23.423 15.0024,23.3512 15.0664,23.2353L19.8751,14.5387C20.3316,13.6936 20.5726,12.7376 20.5726,11.7735C20.5726,8.5618 17.9596,5.9487 14.7479,5.9487ZM14.7479,14.6859C13.142,14.6859 11.8355,13.3794 11.8355,11.7735C11.8355,10.1677 13.142,8.8611 14.7479,8.8611C16.3537,8.8611 17.6602,10.1677 17.6602,11.7735C17.6602,13.3794 16.3537,14.6859 14.7479,14.6859Z"/>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M14.5,14.5m-13.5,0a13.5,13.5 0,1 1,27 0a13.5,13.5 0,1 1,-27 0"
+        android:strokeColor="@drawable/_maa_ic_map__1_res_0x7f080013"
+        android:strokeWidth="2"/>
+</vector>

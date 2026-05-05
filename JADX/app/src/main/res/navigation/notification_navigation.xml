@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/notification_navigation"
+    app:startDestination="@+id/notificationFragment">
+    <fragment
+        android:label="notificationFragment"
+        android:name="id.anteraja.maa.view.ui.NotificationListFragment"
+        android:id="@+id/notificationFragment">
+        <action
+            android:id="@+id/action_itemList_to_itemDetails"
+            app:destination="@+id/notifDetailsFragment"/>
+    </fragment>
+    <fragment
+        android:name="id.anteraja.maa.view.ui.NotificationDetailFragment"
+        android:id="@+id/notifDetailsFragment"/>
+</navigation>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="@color/ripple_magenta">
+    <item
+        android:id="@+id/mask"
+        android:drawable="@drawable/maa_button_selector_v6"/>
+</ripple>

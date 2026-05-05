@@ -1,0 +1,8 @@
+package com.google.android.gms.f.j;
+
+/* JADX INFO: loaded from: classes.dex */
+public interface mu {
+    boolean a();
+
+    boolean b();
+}
